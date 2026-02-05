@@ -1,0 +1,28 @@
+{
+  "workflow_status": "complete",
+  "workflow_type": "single_agent",
+  "total_agents": 1,
+  "agents_created": 1,
+  "agents": [
+    {
+      "name": "Customer Support Agent",
+      "agent_id": "69846e401324d3e7032dd765",
+      "type": "single",
+      "status": "created",
+      "has_knowledge_base": true,
+      "rag_id": "69846e273baf38c4fa584a9e",
+      "response_schema_saved": true,
+      "tested": true
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69846e273baf38c4fa584a9e",
+      "rag_name": "prashanthportfolioknowledgebaseru1x",
+      "name": "Prashanth Portfolio Knowledge Base",
+      "crawl_url": "https://www.prashantrdalai.com/",
+      "crawl_status": "in_progress"
+    }
+  ],
+  "last_updated": "2026-02-05T10:17:51Z"
+}

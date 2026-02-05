@@ -1,0 +1,28 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "69846e401324d3e7032dd765",
+  "test_message": "What is the refund policy for quantum computing services?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-05T10:19:05.179972",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "I don't have that specific information in my knowledge base right now regarding the refund policy for quantum computing services. If you would like, I can connect you with someone who can better assist with that or note your question for a follow-up.",
+      "confidence": 0.3,
+      "sources_used": [],
+      "requires_followup": true,
+      "suggested_actions": [
+        "escalate",
+        "contact_directly"
+      ],
+      "unanswered_question": "What is the refund policy for quantum computing services?"
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-16T06:44:56Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"I don't have that specific information in my knowledge base right now regarding the refund policy for quantum computing services. If you would like, I can connect you with someone who can better assist with that or note your question for a follow-up.\",\n    \"confidence\": 0.3,\n    \"sources_used\": [],\n    \"requires_followup\": true,\n    \"suggested_actions\": [\"escalate\", \"contact_directly\"],\n    \"unanswered_question\": \"What is the refund policy for quantum computing services?\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-16T06:44:56Z\"\n  }\n}"
+}
